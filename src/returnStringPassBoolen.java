@@ -1,6 +1,5 @@
 public class returnStringPassBoolen {
     public static void main(String[] args) {
-        String s="java";
         String methods=m1(false);
         System.out.println(methods);
         int sum=m2("java");
