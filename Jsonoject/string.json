@@ -1,0 +1,14 @@
+{
+  "firstname": "Hello",
+  "lastname": "world",
+  "address": [
+    {
+      "Landmark": "Javastreet",
+      "doornumber": "34"
+    },
+    {
+      "Landmark": "worldstreet",
+      "doornumber": "344"
+    }
+  ]
+}
